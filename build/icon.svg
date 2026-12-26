@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1024"/><stop offset="1" stop-color="#1a2352"/>
+    </linearGradient>
+    <linearGradient id="iris" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#6366f1"/><stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="pupil" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0b1024"/><stop offset="0.75" stop-color="#070a17"/><stop offset="1" stop-color="#1e1b4b"/>
+    </radialGradient>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="none" stroke="#2b3a7a" stroke-width="8" opacity="0.7"/>
+  <path d="M76 256 C 140 150, 200 118, 256 118 C 312 118, 372 150, 436 256 C 372 362, 312 394, 256 394 C 200 394, 140 362, 76 256 Z" fill="#f8fafc"/>
+  <circle cx="256" cy="256" r="112" fill="url(#iris)"/>
+  <circle cx="256" cy="256" r="112" fill="none" stroke="#0b1024" stroke-width="6" opacity="0.35"/>
+  <circle cx="256" cy="256" r="52" fill="url(#pupil)"/>
+  <circle cx="214" cy="214" r="30" fill="#ffffff" opacity="0.92"/>
+  <circle cx="292" cy="300" r="14" fill="#ffffff" opacity="0.35"/>
+  <path d="M60 360 C 120 430, 392 430, 452 360" fill="none" stroke="url(#flow)" stroke-width="14" stroke-linecap="round" opacity="0.85"/>
+  <path d="M60 152 C 120 82, 392 82, 452 152" fill="none" stroke="url(#flow)" stroke-width="14" stroke-linecap="round" opacity="0.85"/>
+</svg>

@@ -1,0 +1,16 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+release/
+coverage/
+.vite/
+*.AppImage
+
+# Logs & environment files
+*.log
+.env*
+!.env.example
+
+# OS & editor files
+.DS_Store
+Thumbs.db
